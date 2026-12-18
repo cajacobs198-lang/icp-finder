@@ -1,7 +1,6 @@
 import json
 import pandas as pd
 import click
-from pathlib import Path
 from .index import Index
 from .search import find
 

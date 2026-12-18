@@ -2,7 +2,6 @@ import os
 import json
 import numpy as np
 from .index import Index
-from .embed import get_embedder, firmographic_text
 
 
 def centroid(vectors: np.ndarray) -> np.ndarray:
